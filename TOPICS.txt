@@ -1,0 +1,17 @@
+stardew-valley
+stardew
+valley
+utility
+windows
+offline-game-utility
+windows-game-tools
+game-companion
+local-data
+quick-setup
+single-player-helper
+settings-panel
+progress-tracker
+gaming-tools
+stardew-valley-utility-windows
+game-settings-panel
+local-game-utility
