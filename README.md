@@ -3,14 +3,14 @@
 <p><strong>Desktop app around stardew valley utility windows</strong></p>
 <p>SMAPI log analyzer, broken mod detection and dependency checker in one offline panel.</p>
 
-<a href="https://northtechnomancer.github.io/stardew-valley-utility/#download"><img src="https://img.shields.io/badge/get-the%20build-86efac?style=flat-square" alt="Get the build"></a>
-<a href="https://northtechnomancer.github.io/stardew-valley-utility/"><img src="https://img.shields.io/badge/landing-page-86efac?style=flat-square" alt="Landing page"></a>
-<img src="https://img.shields.io/badge/version-1.0.0-86efac?style=flat-square" alt="Version 1.0.0">
-<img src="https://img.shields.io/badge/license-MIT-86efac?style=flat-square" alt="MIT license">
+<a href="https://northtechnomancer.github.io/stardew-valley-utility/#download"><img src="https://img.shields.io/badge/get-the%20build-b4552d?style=flat-square" alt="Get the build"></a>
+<a href="https://northtechnomancer.github.io/stardew-valley-utility/"><img src="https://img.shields.io/badge/landing-page-b4552d?style=flat-square" alt="Landing page"></a>
+<img src="https://img.shields.io/badge/version-1.0.0-b4552d?style=flat-square" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/license-MIT-b4552d?style=flat-square" alt="MIT license">
 </div>
 
 <div align="center">
-<a href="https://northtechnomancer.github.io/stardew-valley-utility/"><img src="assets/hero.svg" alt="Stardew Valley Utility panel preview" width="920"></a>
+<a href="https://northtechnomancer.github.io/stardew-valley-utility/"><img src="assets/hero.svg" alt="Stardew Valley Utility preview banner" width="920"></a>
 </div>
 
 ## Design choices
@@ -71,24 +71,24 @@ Play it offline and in single-player. There is no code path that reaches other p
 ## Asked often
 
 <details>
-<summary>Does Stardew Valley Utility need an internet connection?</summary>
+<summary>Which Stardew Valley version does this work with?</summary>
 
-No. Every list, counter and note is written to a small folder on the machine you use, so Stardew Valley sessions keep working fully offline. A newer build is fetched only when you choose to download it.
+The panel is not wired into the Stardew Valley binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can it see or change my game files?</summary>
+<summary>Will Stardew Valley online protection notice Stardew Valley Utility?</summary>
 
-It does not read or modify the Stardew Valley directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Stardew Valley files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Will my data survive a restart?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
+Everything lives in a data folder next to Stardew Valley Utility itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>How is this different from a spreadsheet?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-The rows are pre-built around Stardew Valley: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## No endorsement
