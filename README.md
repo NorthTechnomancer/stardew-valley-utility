@@ -3,10 +3,10 @@
 <p><strong>Desktop app around stardew valley utility windows</strong></p>
 <p>SMAPI log analyzer, broken mod detection and dependency checker in one offline panel.</p>
 
-<a href="https://northtechnomancer.github.io/stardew-valley-utility/#download"><img src="https://img.shields.io/badge/get-the%20build-b4552d?style=flat-square" alt="Get the build"></a>
-<a href="https://northtechnomancer.github.io/stardew-valley-utility/"><img src="https://img.shields.io/badge/landing-page-b4552d?style=flat-square" alt="Landing page"></a>
-<img src="https://img.shields.io/badge/version-1.0.0-b4552d?style=flat-square" alt="Version 1.0.0">
-<img src="https://img.shields.io/badge/license-MIT-b4552d?style=flat-square" alt="MIT license">
+<a href="https://northtechnomancer.github.io/stardew-valley-utility/#download"><img src="https://img.shields.io/badge/GET%20THE%20BUILD-WINDOWS%2010%2F11-1a8cff?style=flat-square&amp;labelColor=4d5158" alt="Get the build"></a>
+<a href="https://northtechnomancer.github.io/stardew-valley-utility/"><img src="https://img.shields.io/badge/LANDING-PAGE-1a8cff?style=flat-square&amp;labelColor=4d5158" alt="Landing page"></a>
+<img src="https://img.shields.io/badge/VERSION-1.0.0-2f6fed?style=flat-square&amp;labelColor=4d5158" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/LICENSE-MIT-31a24c?style=flat-square&amp;labelColor=4d5158" alt="MIT license">
 </div>
 
 <div align="center">
